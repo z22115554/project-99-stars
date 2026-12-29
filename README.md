@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 61 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **51 個專案**送出 139 份 PR。
+**本輪已送出 65 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **55 個專案**送出 143 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 30 | 61 | 3 | 57 | 1 |
-| 前輪 | 22 | 78 | 5 | 73 | 0 |
-| **兩輪合計** | **51** | **139** | **8** | **130** | **1** |
+| 本輪 | 34 | 65 | 3 | 61 | 1 |
+| 前輪 | 22 | 78 | 11 | 67 | 0 |
+| **兩輪合計** | **55** | **143** | **14** | **128** | **1** |
 
-截至 **2026-12-29 21:18（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 22:40（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -24,6 +24,12 @@
 
 | 合併日期（台灣） | 上游 PR | 使用者得到的改善 |
 | --- | --- | --- |
+| 2026-12-29 | [gwmod/nlmod #632](https://github.com/gwmod/nlmod/pull/632) | 輸出時間與模型一致時保留時間座標屬性 |
+| 2026-12-29 | [gwmod/nlmod #631](https://github.com/gwmod/nlmod/pull/631) | 允許 gdf_to_grid 將格位輸出為整數欄位 |
+| 2026-12-29 | [gwmod/nlmod #630](https://github.com/gwmod/nlmod/pull/630) | 以布林遮罩重新取樣時保留模型層索引 |
+| 2026-12-29 | [gwmod/nlmod #629](https://github.com/gwmod/nlmod/pull/629) | 篩選後沒有資料時略過 CNC 與 WEL 套件 |
+| 2026-12-29 | [gwmod/nlmod #628](https://github.com/gwmod/nlmod/pull/628) | 說明大型模型如何停用季節性流量觀測 |
+| 2026-12-29 | [gwmod/nlmod #627](https://github.com/gwmod/nlmod/pull/627) | 加權平均前先對齊推算出的來源層頂面 |
 | 2026-12-29 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 比較不同型別的值時，可以選擇直接替換，例如把陣列改為物件 |
 | 2026-12-29 | [haxqer/vast #17](https://github.com/haxqer/vast/pull/17) | 解碼時提早辨識 VMAP 和 HTML 回應，避免誤當成 VAST。維護者[確認既有範例輸出不變](https://github.com/haxqer/vast/pull/17#issuecomment-8180250684) |
 | 2026-12-29 | [snorwin/jsonpatch #155](https://github.com/snorwin/jsonpatch/pull/155) | 讓維護者能以 Ginkgo v2 和 gmeasure 執行模糊比對的效能測試 |
@@ -108,11 +114,15 @@
 | 59 | [teekennedy/goldmark-markdown #40](https://github.com/teekennedy/goldmark-markdown/pull/40) | 22 | 隔離同時轉換的 Markdown 文件，避免引文多出空行、另一份文件遺失內容 | 開放中 |
 | 60 | [nginxinc/nginx-go-crossplane #182](https://github.com/nginxinc/nginx-go-crossplane/pull/182) | 99 | 允許第三方模組自訂區塊內的參數規則，避免把鍵名誤判成未知指令 | 開放中 |
 | 61 | [kensnyder/any-date-parser #55](https://github.com/kensnyder/any-date-parser/pull/55) | 55 | 保留非 ISO 日期與 24 小時制時間的時區偏移，避免把 `+0900` 誤認為年份 | 開放中 |
+| 62 | [inukshuk/edtf.js #60](https://github.com/inukshuk/edtf.js/pull/60) | 78 | 啟用季節區間功能時，讓起始日期未知的區間也能正常解析 | 開放中 |
+| 63 | [qunitjs/eslint-plugin-qunit #699](https://github.com/qunitjs/eslint-plugin-qunit/pull/699) | 33 | 避免把迴圈或回呼中的一般函式呼叫誤認為斷言，導致 `require-expect` 誤報 | 開放中 |
+| 64 | [subeshb1/Nepali-Date #81](https://github.com/subeshb1/Nepali-Date/pull/81) | 68 | 依尼泊爾曆的實際月份天數驗證字串，避免將錯誤日期自動進位 | 開放中 |
+| 65 | [perliedman/ocad2geojson #39](https://github.com/perliedman/ocad2geojson/pull/39) | 47 | 轉換地圖座標時依磁北與方格北的夾角旋轉，並保留 `TdPoly` 旗標 | 開放中 |
 
 ## 前輪投稿
 
 <details>
-<summary>展開 78 份投稿，包含 5 份已合併的改動</summary>
+<summary>展開 78 份投稿，包含 11 份已合併的改動</summary>
 
 | 序號 | 上游 PR | 改動 | 狀態 |
 | ---: | --- | --- | --- |
@@ -157,7 +167,7 @@
 | 39 | [Deltares/HYDROLIB-core #1348](https://github.com/Deltares/HYDROLIB-core/pull/1348) | 保留堰頂範圍以外的閘門開口寬度 | 開放中 |
 | 40 | [levchak0910/css-media-splitter #10](https://github.com/levchak0910/css-media-splitter/pull/10) | 把 CSS 載入器放進 Nuxt 4 含頁首的程式區塊 | 開放中 |
 | 41 | [NHFLO/tools #78](https://github.com/NHFLO/tools/pull/78) | 排除北海網格，避免錯誤建立排水邊界 | 開放中 |
-| 42 | [gwmod/nlmod #627](https://github.com/gwmod/nlmod/pull/627) | 加權平均前先對齊推算出的來源層頂面 | 開放中 |
+| 42 | [gwmod/nlmod #627](https://github.com/gwmod/nlmod/pull/627) | 加權平均前先對齊推算出的來源層頂面 | **已合併** |
 | 43 | [Deltares/HYDROLIB-core #1349](https://github.com/Deltares/HYDROLIB-core/pull/1349) | 拒絕 XYN 和 INI 檔中的空白與重複測站名稱 | 開放中 |
 | 44 | [egberts/bind9_parser #74](https://github.com/egberts/bind9_parser/pull/74) | 示範如何解析 named.conf 註解及處理引用檔案 | 開放中 |
 | 45 | [ubersan/pylic #141](https://github.com/ubersan/pylic/pull/141) | 新增依授權分組列出已安裝套件的選項 | 開放中 |
@@ -166,8 +176,8 @@
 | 48 | [manaakiwhenua/rhealpixdggs-py #238](https://github.com/manaakiwhenua/rhealpixdggs-py/pull/238) | 跨解析度與網格面接縫計算 ZoneSet 外露邊長 | 開放中 |
 | 49 | [sphinx-contrib/autoprogram #86](https://github.com/sphinx-contrib/autoprogram/pull/86) | 產生說明文件時可模擬匯入選用的命令列依賴 | 開放中 |
 | 50 | [jonathaneunice/ansiwrap #26](https://github.com/jonathaneunice/ansiwrap/pull/26) | 示範如何在明確換行後保留 ANSI 樣式 | 開放中 |
-| 51 | [gwmod/nlmod #628](https://github.com/gwmod/nlmod/pull/628) | 說明大型模型如何停用季節性流量觀測 | 開放中 |
-| 52 | [gwmod/nlmod #629](https://github.com/gwmod/nlmod/pull/629) | 篩選後沒有資料時略過 CNC 與 WEL 套件 | 依[維護者提問](https://github.com/gwmod/nlmod/pull/629#issuecomment-8151734230)另補五處空資料處理，[10 項回歸測試通過](https://github.com/gwmod/nlmod/pull/629#issuecomment-8159946679)，待審查 |
+| 51 | [gwmod/nlmod #628](https://github.com/gwmod/nlmod/pull/628) | 說明大型模型如何停用季節性流量觀測 | **已合併** |
+| 52 | [gwmod/nlmod #629](https://github.com/gwmod/nlmod/pull/629) | 篩選後沒有資料時略過 CNC 與 WEL 套件 | **已合併** |
 | 53 | [NHFLO/tools #79](https://github.com/NHFLO/tools/pull/79) | 放置 Tata 水井前篩選資料並略過不合適的井篩 | 開放中 |
 | 54 | [usb-tools/python-hid-parser #34](https://github.com/usb-tools/python-hid-parser/pull/34) | 同一陣列項目的不相容用途只回報一次 | 開放中 |
 | 55 | [Deltares/HYDROLIB-core #1350](https://github.com/Deltares/HYDROLIB-core/pull/1350) | 支援只有橋墩及組合式的橋梁定義 | 開放中 |
@@ -179,16 +189,16 @@
 | 61 | [sphinx-contrib/autoprogram #87](https://github.com/sphinx-contrib/autoprogram/pull/87) | 保留多行參數說明中的相對縮排 | 開放中 |
 | 62 | [fedora-python/tox-current-env #97](https://github.com/fedora-python/tox-current-env/pull/97) | 在 tox 4 的目前環境中保留原有的 PATH 搜尋順序 | 開放中 |
 | 63 | [ManimCommunity/ManimPango #136](https://github.com/ManimCommunity/ManimPango/pull/136) | 讓純文字與標記文字共用 Pango 排版設定 | 開放中 |
-| 64 | [gwmod/nlmod #630](https://github.com/gwmod/nlmod/pull/630) | 以布林遮罩重新取樣時保留模型層索引 | 開放中 |
+| 64 | [gwmod/nlmod #630](https://github.com/gwmod/nlmod/pull/630) | 以布林遮罩重新取樣時保留模型層索引 | **已合併** |
 | 65 | [Deltares/HYDROLIB-core #1352](https://github.com/Deltares/HYDROLIB-core/pull/1352) | 依演算法檢查潰壩缺口的成長參數 | 開放中 |
 | 66 | [CenterForOpenScience/waterbutler #508](https://github.com/CenterForOpenScience/waterbutler/pull/508) | 說明 OSFStorage 如何取得檔案系統目錄 | 開放中 |
 | 67 | [NHFLO/tools #81](https://github.com/NHFLO/tools/pull/81) | 重複建立河川邊界時避免重複計入池塘傳導係數 | 開放中 |
 | 68 | [opera-adt/opera-utils #237](https://github.com/opera-adt/opera-utils/pull/237) | 允許依位移觀測時間儲存空間變異數 | 開放中 |
 | 69 | [Deltares/HYDROLIB-core #1353](https://github.com/Deltares/HYDROLIB-core/pull/1353) | 支援在 MDU 輸出區段指定 mapOutputPolygonFile | 開放中 |
 | 70 | [usb-tools/python-hid-parser #35](https://github.com/usb-tools/python-hid-parser/pull/35) | 未提供報告 ID 時列出可用的 ID | 開放中 |
-| 71 | [gwmod/nlmod #631](https://github.com/gwmod/nlmod/pull/631) | 允許 gdf_to_grid 將格位輸出為整數欄位 | 維護者[肯定修正方向](https://github.com/gwmod/nlmod/pull/631#issuecomment-8150883301)，已[回覆相容性建議](https://github.com/gwmod/nlmod/pull/631#issuecomment-8159629480)，是否合併及時程待討論 |
+| 71 | [gwmod/nlmod #631](https://github.com/gwmod/nlmod/pull/631) | 允許 gdf_to_grid 將格位輸出為整數欄位 | **已合併** |
 | 72 | [ubersan/pylic #142](https://github.com/ubersan/pylic/pull/142) | 加入全域詳細模式，將診斷資訊寫到標準錯誤 | 開放中 |
-| 73 | [gwmod/nlmod #632](https://github.com/gwmod/nlmod/pull/632) | 輸出時間與模型一致時保留時間座標屬性 | 開放中 |
+| 73 | [gwmod/nlmod #632](https://github.com/gwmod/nlmod/pull/632) | 輸出時間與模型一致時保留時間座標屬性 | **已合併** |
 | 74 | [NHFLO/tools #82](https://github.com/NHFLO/tools/pull/82) | 允許使用離線水位分區與快取資料建立排水邊界 | 開放中 |
 | 75 | [sphinx-contrib/autoprogram #88](https://github.com/sphinx-contrib/autoprogram/pull/88) | 在產生的文件中隱藏指定選項，保留命令列說明 | 開放中 |
 | 76 | [gwmod/nlmod #633](https://github.com/gwmod/nlmod/pull/633) | 讓 xyz_to_cid 接受平面座標和指定的模型層 | 開放中 |
