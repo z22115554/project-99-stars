@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 35 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **48 個專案**送出 113 份 PR。
+**本輪已送出 37 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **50 個專案**送出 115 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 27 | 35 | 2 | 32 | 1 |
-| 前輪 | 22 | 78 | 3 | 75 | 0 |
-| **兩輪合計** | **48** | **113** | **5** | **107** | **1** |
+| 本輪 | 29 | 37 | 2 | 34 | 1 |
+| 前輪 | 22 | 78 | 4 | 74 | 0 |
+| **兩輪合計** | **50** | **115** | **6** | **108** | **1** |
 
-截至 **2026-12-29 16:55（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 16:59（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -24,6 +24,7 @@
 
 | 合併日期（台灣） | 上游 PR | 使用者得到的改善 |
 | --- | --- | --- |
+| 2026-12-29 | [snorwin/jsonpatch #155](https://github.com/snorwin/jsonpatch/pull/155) | 讓維護者能以 Ginkgo v2 和 gmeasure 執行模糊比對的效能測試 |
 | 2026-12-29 | [JelleZijlstra/sqltree #99](https://github.com/JelleZijlstra/sqltree/pull/99) | 讓 Redshift 查詢能解析不分大小寫的 `ILIKE` 和 `NOT ILIKE` |
 | 2026-12-29 | [JelleZijlstra/sqltree #100](https://github.com/JelleZijlstra/sqltree/pull/100) | 允許直接讀取以底線開頭的資料表名稱，例如 `_events` |
 | 2026-12-28 | [osgeonepal/osmsg #61](https://github.com/osgeonepal/osmsg/pull/61) | 在使用者統計中顯示最近一筆符合條件的 OpenStreetMap 變更集時間 |
@@ -79,11 +80,13 @@
 | 33 | [python-tap/pytest-tap #147](https://github.com/python-tap/pytest-tap/pull/147) | 46 | 在 TAP 串流中保留 pytest 收集測試失敗時的錯誤訊息 | 開放中 |
 | 34 | [closeio/quotequail #103](https://github.com/closeio/quotequail/pull/103) | 71 | 保留轉寄郵件本文開頭含冒號的欄位，例如 `Timezone: UTC` | 開放中 |
 | 35 | [haxqer/vast #17](https://github.com/haxqer/vast/pull/17) | 57 | 解碼時檢查 XML 根元素，避免把 VMAP 文件誤讀為 VAST | 開放中 |
+| 36 | [Colin-b/keepachangelog #66](https://github.com/Colin-b/keepachangelog/pull/66) | 52 | 保留版本標題與連結標籤的大小寫，避免更動預發行版和建置識別碼 | 開放中 |
+| 37 | [pamoller/xmlformatter #23](https://github.com/pamoller/xmlformatter/pull/23) | 37 | 從標準輸入讀取原始位元組，避免 XML 中的西里爾字母和變音字母出現亂碼 | 開放中 |
 
 ## 前輪投稿
 
 <details>
-<summary>展開 78 份投稿，包含 3 份已合併的改動</summary>
+<summary>展開 78 份投稿，包含 4 份已合併的改動</summary>
 
 | 序號 | 上游 PR | 改動 | 狀態 |
 | ---: | --- | --- | --- |
@@ -101,7 +104,7 @@
 | 12 | [fedora-python/tox-current-env #94](https://github.com/fedora-python/tox-current-env/pull/94) | 說明 --print-deps-to 如何處理依賴與限制檔 | 開放中 |
 | 13 | [egberts/bind9_parser #72](https://github.com/egberts/bind9_parser/pull/72) | 接受只有一個字元的二級網域標籤 | 開放中 |
 | 14 | [yukinarit/envclasses #43](https://github.com/yukinarit/envclasses/pull/43) | 依元素型別讀取不定長度的 tuple | 開放中 |
-| 15 | [snorwin/jsonpatch #155](https://github.com/snorwin/jsonpatch/pull/155) | 以 Ginkgo v2 和 gmeasure 執行模糊比對的效能測試 | 開放中 |
+| 15 | [snorwin/jsonpatch #155](https://github.com/snorwin/jsonpatch/pull/155) | 以 Ginkgo v2 和 gmeasure 執行模糊比對的效能測試 | **已合併** |
 | 16 | [sloria/sphinx-issues #228](https://github.com/sloria/sphinx-issues/pull/228) | 在使用者名稱前接受數字 GitHub ID | 開放中 |
 | 17 | [ubersan/pylic #139](https://github.com/ubersan/pylic/pull/139) | 指出 pylic 設定表中無法辨識的鍵 | 開放中 |
 | 18 | [sphinx-contrib/autoprogram #84](https://github.com/sphinx-contrib/autoprogram/pull/84) | 說明解析器工廠回傳已解析參數時的處理方式 | 開放中 |
