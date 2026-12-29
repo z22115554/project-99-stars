@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 60 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **50 個專案**送出 138 份 PR。
+**本輪已送出 61 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **51 個專案**送出 139 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 29 | 60 | 3 | 56 | 1 |
-| 前輪 | 22 | 78 | 4 | 74 | 0 |
-| **兩輪合計** | **50** | **138** | **7** | **130** | **1** |
+| 本輪 | 30 | 61 | 3 | 57 | 1 |
+| 前輪 | 22 | 78 | 5 | 73 | 0 |
+| **兩輪合計** | **51** | **139** | **8** | **130** | **1** |
 
-截至 **2026-12-29 19:57（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 21:18（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -24,6 +24,7 @@
 
 | 合併日期（台灣） | 上游 PR | 使用者得到的改善 |
 | --- | --- | --- |
+| 2026-12-29 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 比較不同型別的值時，可以選擇直接替換，例如把陣列改為物件 |
 | 2026-12-29 | [haxqer/vast #17](https://github.com/haxqer/vast/pull/17) | 解碼時提早辨識 VMAP 和 HTML 回應，避免誤當成 VAST。維護者[確認既有範例輸出不變](https://github.com/haxqer/vast/pull/17#issuecomment-8180250684) |
 | 2026-12-29 | [snorwin/jsonpatch #155](https://github.com/snorwin/jsonpatch/pull/155) | 讓維護者能以 Ginkgo v2 和 gmeasure 執行模糊比對的效能測試 |
 | 2026-12-29 | [JelleZijlstra/sqltree #99](https://github.com/JelleZijlstra/sqltree/pull/99) | 讓 Redshift 查詢能解析不分大小寫的 `ILIKE` 和 `NOT ILIKE` |
@@ -106,17 +107,18 @@
 | 58 | [RegioHelden/django-kafka #435](https://github.com/RegioHelden/django-kafka/pull/435) | 20 | 讓單一來源主題的模型能依主題暫停發送事件，恢復寫入後自動清除旗標 | 開放中 |
 | 59 | [teekennedy/goldmark-markdown #40](https://github.com/teekennedy/goldmark-markdown/pull/40) | 22 | 隔離同時轉換的 Markdown 文件，避免引文多出空行、另一份文件遺失內容 | 開放中 |
 | 60 | [nginxinc/nginx-go-crossplane #182](https://github.com/nginxinc/nginx-go-crossplane/pull/182) | 99 | 允許第三方模組自訂區塊內的參數規則，避免把鍵名誤判成未知指令 | 開放中 |
+| 61 | [kensnyder/any-date-parser #55](https://github.com/kensnyder/any-date-parser/pull/55) | 55 | 保留非 ISO 日期與 24 小時制時間的時區偏移，避免把 `+0900` 誤認為年份 | 開放中 |
 
 ## 前輪投稿
 
 <details>
-<summary>展開 78 份投稿，包含 4 份已合併的改動</summary>
+<summary>展開 78 份投稿，包含 5 份已合併的改動</summary>
 
 | 序號 | 上游 PR | 改動 | 狀態 |
 | ---: | --- | --- | --- |
 | 1 | [novoid/orgformat #6](https://github.com/novoid/orgformat/pull/6) | 讓 Org 時間戳記接受不同語系的星期縮寫 | **已合併** |
 | 2 | [bsoyka/advent-of-code-ocr #51](https://github.com/bsoyka/advent-of-code-ocr/pull/51) | 把 Click 移到可選的命令列工具依賴 | 開放中 |
-| 3 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 讓呼叫者選擇在值的種類不同時直接替換 | [已核准](https://github.com/snorwin/jsonpatch/pull/154#pullrequestreview-6542265688)，待合併 |
+| 3 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 讓呼叫者選擇在值的種類不同時直接替換 | **已合併** |
 | 4 | [egberts/bind9_parser #71](https://github.com/egberts/bind9_parser/pull/71) | 解析路徑中相鄰的引號與非引號片段 | 開放中 |
 | 5 | [yukinarit/envclasses #42](https://github.com/yukinarit/envclasses/pull/42) | 從環境變數讀取 Decimal 時保留精度 | 開放中 |
 | 6 | [fedora-python/tox-current-env #93](https://github.com/fedora-python/tox-current-env/pull/93) | 補測未設定依賴或額外套件時的輸出 | 開放中 |
