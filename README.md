@@ -16,7 +16,7 @@
 | 前輪 | 22 | 78 | 4 | 74 | 0 |
 | **兩輪合計** | **50** | **138** | **7** | **130** | **1** |
 
-截至 **2026-12-29 19:17（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 19:36（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -143,7 +143,7 @@
 | 27 | [osgeonepal/osmsg #61](https://github.com/osgeonepal/osmsg/pull/61) | 在使用者統計中顯示最近一筆符合條件的 OpenStreetMap 變更集時間 | **已合併** |
 | 28 | [jonathaneunice/ansiwrap #25](https://github.com/jonathaneunice/ansiwrap/pull/25) | 依可見字元邊界拆分帶有 ANSI 色碼的長字串 | 開放中 |
 | 29 | [opera-adt/opera-utils #235](https://github.com/opera-adt/opera-utils/pull/235) | 計算 DISP 品質平均值時排除遮罩中的無資料像元 | 開放中 |
-| 30 | [gwmod/nlmod #626](https://github.com/gwmod/nlmod/pull/626) | 讓同一網格內的不同地理要素可分組彙整 | 開放中 |
+| 30 | [gwmod/nlmod #626](https://github.com/gwmod/nlmod/pull/626) | 讓同一網格內的不同地理要素可分組彙整 | 已同步上游的 PyShp 修正，[Python 3.11、3.12 各通過 256 項測試](https://github.com/gwmod/nlmod/actions/runs/52510482069)，待審查 |
 | 31 | [ManimCommunity/ManimPango #135](https://github.com/ManimCommunity/ManimPango/pull/135) | 避免 pytest 收集測試時掃描系統字型 | 開放中 |
 | 32 | [egberts/bind9_parser #73](https://github.com/egberts/bind9_parser/pull/73) | 允許引號內的 RFC 2317 區域名稱包含斜線 | 開放中 |
 | 33 | [ubersan/pylic #140](https://github.com/ubersan/pylic/pull/140) | 檢查舊版套件中繼資料的所有授權分類 | 開放中 |
