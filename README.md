@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 65 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **55 個專案**送出 143 份 PR。
+**本輪已送出 71 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **61 個專案**送出 149 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 34 | 65 | 3 | 61 | 1 |
+| 本輪 | 40 | 71 | 3 | 67 | 1 |
 | 前輪 | 22 | 78 | 11 | 67 | 0 |
-| **兩輪合計** | **55** | **143** | **14** | **128** | **1** |
+| **兩輪合計** | **61** | **149** | **14** | **134** | **1** |
 
-截至 **2026-12-29 22:40（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 22:50（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -118,6 +118,12 @@
 | 63 | [qunitjs/eslint-plugin-qunit #699](https://github.com/qunitjs/eslint-plugin-qunit/pull/699) | 33 | 避免把迴圈或回呼中的一般函式呼叫誤認為斷言，導致 `require-expect` 誤報 | 開放中 |
 | 64 | [subeshb1/Nepali-Date #81](https://github.com/subeshb1/Nepali-Date/pull/81) | 68 | 依尼泊爾曆的實際月份天數驗證字串，避免將錯誤日期自動進位 | 開放中 |
 | 65 | [perliedman/ocad2geojson #39](https://github.com/perliedman/ocad2geojson/pull/39) | 47 | 轉換地圖座標時依磁北與方格北的夾角旋轉，並保留 `TdPoly` 旗標 | 開放中 |
+| 66 | [roskakori/cutplace #180](https://github.com/roskakori/cutplace/pull/180) | 20 | 改用 Python 標準函式庫查詢版本，避免未安裝 `setuptools` 時載入失敗 | 開放中 |
+| 67 | [LaunchPlatform/beancount-black #32](https://github.com/LaunchPlatform/beancount-black/pull/32) | 53 | 用中日韓與全形字元的顯示寬度對齊帳戶名稱後的金額 | 開放中 |
+| 68 | [jugmac00/flask-reuploaded #190](https://github.com/jugmac00/flask-reuploaded/pull/190) | 67 | 讓上傳測試保留自訂 HTTP 標頭，包括同名標頭的多個值 | 開放中 |
+| 69 | [stenciljs/eslint-plugin #241](https://github.com/stenciljs/eslint-plugin/pull/241) | 72 | 讓 ESLint 遇到不帶括號的自訂裝飾器時仍能檢查同一方法上的 Stencil 裝飾器 | 開放中 |
+| 70 | [weirongxu/lrc-kit #41](https://github.com/weirongxu/lrc-kit/pull/41) | 33 | 修正時間的小數補零與跨分鐘進位，並保留手動建立的文字 | 開放中 |
+| 71 | [breml/logstash-config #39](https://github.com/breml/logstash-config/pull/39) | 48 | 略過內容沒有改變的 Logstash 設定檔，保留修改時間並繼續格式化其他檔案 | 開放中 |
 
 ## 前輪投稿
 
