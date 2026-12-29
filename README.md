@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 49 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **50 個專案**送出 127 份 PR。
+**本輪已送出 52 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **50 個專案**送出 130 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 29 | 49 | 3 | 45 | 1 |
+| 本輪 | 29 | 52 | 3 | 48 | 1 |
 | 前輪 | 22 | 78 | 4 | 74 | 0 |
-| **兩輪合計** | **50** | **127** | **7** | **119** | **1** |
+| **兩輪合計** | **50** | **130** | **7** | **122** | **1** |
 
-截至 **2026-12-29 18:05（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 18:22（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -95,6 +95,9 @@
 | 47 | [aredwood/zonefile-parser #67](https://github.com/aredwood/zonefile-parser/pull/67) | 14 | 保留 DS、NSEC、DNSKEY 和 RRSIG 記錄的所有文字欄位，支援跨行與省略名稱的寫法 | 開放中 |
 | 48 | [JelleZijlstra/sqltree #102](https://github.com/JelleZijlstra/sqltree/pull/102) | 64 | 依 SQL 方言判斷雙直線是字串串接還是邏輯運算，修正比較式的解析順序與換行 | 開放中 |
 | 49 | [priv-kweihmann/systemdlint #88](https://github.com/priv-kweihmann/systemdlint/pull/88) | 54 | 修正 UMask 權限判斷，避免將嚴格的遮罩誤報為任何人都能寫入 | 開放中 |
+| 50 | [DanielNoord/pydocstringformatter #621](https://github.com/DanielNoord/pydocstringformatter/pull/621) | 91 | 保留以 Python 互動範例開頭的說明文字，避免加句點或換行破壞程式碼 | 開放中 |
+| 51 | [at-wat/ebml-go #244](https://github.com/at-wat/ebml-go/pull/244) | 95 | 讓解碼器在已知長度的 Segment 內讀取未標明長度的 Cluster | 開放中 |
+| 52 | [closeio/quotequail #105](https://github.com/closeio/quotequail/pull/105) | 71 | 辨識德文 Outlook 的代寄格式，從轉寄信中取出被代理人的寄件地址 | 開放中 |
 
 ## 前輪投稿
 
