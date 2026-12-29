@@ -16,7 +16,7 @@
 | 前輪 | 22 | 78 | 4 | 74 | 0 |
 | **兩輪合計** | **50** | **138** | **7** | **130** | **1** |
 
-截至 **2026-12-29 19:36（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 19:57（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -138,12 +138,12 @@
 | 22 | [Deltares/HYDROLIB-core #1346](https://github.com/Deltares/HYDROLIB-core/pull/1346) | 標註 mesh1d_add_branch 回傳的分支名稱型別 | 開放中 |
 | 23 | [manaakiwhenua/rhealpixdggs-py #236](https://github.com/manaakiwhenua/rhealpixdggs-py/pull/236) | 高扁率時以數值方法反推等積緯度 | 開放中 |
 | 24 | [Deltares/HYDROLIB-core #1347](https://github.com/Deltares/HYDROLIB-core/pull/1347) | 讓網格與連結的陣列型別標註反映資料型別 | 開放中 |
-| 25 | [gwmod/nlmod #625](https://github.com/gwmod/nlmod/pull/625) | 將地表水紀錄分配到模型層時要求提供 rbot | 開放中 |
+| 25 | [gwmod/nlmod #625](https://github.com/gwmod/nlmod/pull/625) | 將地表水紀錄分配到模型層時要求提供 rbot | [維護者認為可合併](https://github.com/gwmod/nlmod/pull/625#issuecomment-8151443993)，尚未合併 |
 | 26 | [opera-adt/opera-utils #234](https://github.com/opera-adt/opera-utils/pull/234) | 下載第二級資料產品前先列出缺少的 burst ID | 開放中 |
 | 27 | [osgeonepal/osmsg #61](https://github.com/osgeonepal/osmsg/pull/61) | 在使用者統計中顯示最近一筆符合條件的 OpenStreetMap 變更集時間 | **已合併** |
 | 28 | [jonathaneunice/ansiwrap #25](https://github.com/jonathaneunice/ansiwrap/pull/25) | 依可見字元邊界拆分帶有 ANSI 色碼的長字串 | 開放中 |
 | 29 | [opera-adt/opera-utils #235](https://github.com/opera-adt/opera-utils/pull/235) | 計算 DISP 品質平均值時排除遮罩中的無資料像元 | 開放中 |
-| 30 | [gwmod/nlmod #626](https://github.com/gwmod/nlmod/pull/626) | 讓同一網格內的不同地理要素可分組彙整 | 已同步上游的 PyShp 修正，[Python 3.11、3.12 各通過 256 項測試](https://github.com/gwmod/nlmod/actions/runs/52510482069)，待審查 |
+| 30 | [gwmod/nlmod #626](https://github.com/gwmod/nlmod/pull/626) | 讓同一網格內的不同地理要素可分組彙整 | 已同步上游的 PyShp 修正，[Python 3.11、3.12 各通過 256 項測試](https://github.com/gwmod/nlmod/actions/runs/52510482069)，文件建置也已通過，待審查 |
 | 31 | [ManimCommunity/ManimPango #135](https://github.com/ManimCommunity/ManimPango/pull/135) | 避免 pytest 收集測試時掃描系統字型 | 開放中 |
 | 32 | [egberts/bind9_parser #73](https://github.com/egberts/bind9_parser/pull/73) | 允許引號內的 RFC 2317 區域名稱包含斜線 | 開放中 |
 | 33 | [ubersan/pylic #140](https://github.com/ubersan/pylic/pull/140) | 檢查舊版套件中繼資料的所有授權分類 | 開放中 |
@@ -165,7 +165,7 @@
 | 49 | [sphinx-contrib/autoprogram #86](https://github.com/sphinx-contrib/autoprogram/pull/86) | 產生說明文件時可模擬匯入選用的命令列依賴 | 開放中 |
 | 50 | [jonathaneunice/ansiwrap #26](https://github.com/jonathaneunice/ansiwrap/pull/26) | 示範如何在明確換行後保留 ANSI 樣式 | 開放中 |
 | 51 | [gwmod/nlmod #628](https://github.com/gwmod/nlmod/pull/628) | 說明大型模型如何停用季節性流量觀測 | 開放中 |
-| 52 | [gwmod/nlmod #629](https://github.com/gwmod/nlmod/pull/629) | 篩選後沒有資料時略過 CNC 與 WEL 套件 | 開放中 |
+| 52 | [gwmod/nlmod #629](https://github.com/gwmod/nlmod/pull/629) | 篩選後沒有資料時略過 CNC 與 WEL 套件 | 依[維護者提問](https://github.com/gwmod/nlmod/pull/629#issuecomment-8151734230)另補五處空資料處理，[10 項回歸測試通過](https://github.com/gwmod/nlmod/pull/629#issuecomment-8159946679)，待審查 |
 | 53 | [NHFLO/tools #79](https://github.com/NHFLO/tools/pull/79) | 放置 Tata 水井前篩選資料並略過不合適的井篩 | 開放中 |
 | 54 | [usb-tools/python-hid-parser #34](https://github.com/usb-tools/python-hid-parser/pull/34) | 同一陣列項目的不相容用途只回報一次 | 開放中 |
 | 55 | [Deltares/HYDROLIB-core #1350](https://github.com/Deltares/HYDROLIB-core/pull/1350) | 支援只有橋墩及組合式的橋梁定義 | 開放中 |
@@ -184,7 +184,7 @@
 | 68 | [opera-adt/opera-utils #237](https://github.com/opera-adt/opera-utils/pull/237) | 允許依位移觀測時間儲存空間變異數 | 開放中 |
 | 69 | [Deltares/HYDROLIB-core #1353](https://github.com/Deltares/HYDROLIB-core/pull/1353) | 支援在 MDU 輸出區段指定 mapOutputPolygonFile | 開放中 |
 | 70 | [usb-tools/python-hid-parser #35](https://github.com/usb-tools/python-hid-parser/pull/35) | 未提供報告 ID 時列出可用的 ID | 開放中 |
-| 71 | [gwmod/nlmod #631](https://github.com/gwmod/nlmod/pull/631) | 允許 gdf_to_grid 將格位輸出為整數欄位 | 開放中 |
+| 71 | [gwmod/nlmod #631](https://github.com/gwmod/nlmod/pull/631) | 允許 gdf_to_grid 將格位輸出為整數欄位 | 維護者[肯定修正方向](https://github.com/gwmod/nlmod/pull/631#issuecomment-8150883301)，已[回覆相容性建議](https://github.com/gwmod/nlmod/pull/631#issuecomment-8159629480)，是否合併及時程待討論 |
 | 72 | [ubersan/pylic #142](https://github.com/ubersan/pylic/pull/142) | 加入全域詳細模式，將診斷資訊寫到標準錯誤 | 開放中 |
 | 73 | [gwmod/nlmod #632](https://github.com/gwmod/nlmod/pull/632) | 輸出時間與模型一致時保留時間座標屬性 | 開放中 |
 | 74 | [NHFLO/tools #82](https://github.com/NHFLO/tools/pull/82) | 允許使用離線水位分區與快取資料建立排水邊界 | 開放中 |
