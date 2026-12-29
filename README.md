@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 27 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **40 個專案**送出 105 份 PR。
+**本輪已送出 31 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **44 個專案**送出 109 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 19 | 27 | 2 | 24 | 1 |
+| 本輪 | 23 | 31 | 2 | 28 | 1 |
 | 前輪 | 22 | 78 | 3 | 75 | 0 |
-| **兩輪合計** | **40** | **105** | **5** | **99** | **1** |
+| **兩輪合計** | **44** | **109** | **5** | **103** | **1** |
 
-截至 **2026-12-29 15:09（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 16:48（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -71,6 +71,10 @@
 | 25 | [choria-io/fisk #91](https://github.com/choria-io/fisk/pull/91) | 24 | 避免把 --b=false 中的 false 當成檔名 | 開放中 |
 | 26 | [rafaelcaricio/gradient-parser #58](https://github.com/rafaelcaricio/gradient-parser/pull/58) | 70 | 支援 CSS 漸層的色彩插值方式與色相方向 | 開放中 |
 | 27 | [aredwood/zonefile-parser #66](https://github.com/aredwood/zonefile-parser/pull/66) | 14 | 修正跨行 SOA 紀錄把序號和更新間隔讀成同一個數字 | 開放中 |
+| 28 | [JannisX11/MolangJS #13](https://github.com/JannisX11/MolangJS/pull/13) | 28 | 修正 `copy_sign` 遇到正負零及 `inverse_lerp` 上下限相同時的運算結果 | 開放中 |
+| 29 | [moneals/addresser #53](https://github.com/moneals/addresser/pull/53) | 41 | 避免未標示街道類型的地址在遇到重音字母或連字號時被截斷 | 開放中 |
+| 30 | [teekennedy/goldmark-markdown #38](https://github.com/teekennedy/goldmark-markdown/pull/38) | 22 | 允許選用底線標示 Markdown 強調文字，保留單字內必要的星號 | 開放中 |
+| 31 | [gb-libs/pydantic-geojson #166](https://github.com/gb-libs/pydantic-geojson/pull/166) | 39 | 輸出 GeoJSON 二維座標時省略不存在的高度，並保留數值為零的高度 | 開放中 |
 
 ## 前輪投稿
 
@@ -81,7 +85,7 @@
 | ---: | --- | --- | --- |
 | 1 | [novoid/orgformat #6](https://github.com/novoid/orgformat/pull/6) | 讓 Org 時間戳記接受不同語系的星期縮寫 | **已合併** |
 | 2 | [bsoyka/advent-of-code-ocr #51](https://github.com/bsoyka/advent-of-code-ocr/pull/51) | 把 Click 移到可選的命令列工具依賴 | 開放中 |
-| 3 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 讓呼叫者選擇在值的種類不同時直接替換 | 開放中 |
+| 3 | [snorwin/jsonpatch #154](https://github.com/snorwin/jsonpatch/pull/154) | 讓呼叫者選擇在值的種類不同時直接替換 | [已核准](https://github.com/snorwin/jsonpatch/pull/154#pullrequestreview-6542265688)，待合併 |
 | 4 | [egberts/bind9_parser #71](https://github.com/egberts/bind9_parser/pull/71) | 解析路徑中相鄰的引號與非引號片段 | 開放中 |
 | 5 | [yukinarit/envclasses #42](https://github.com/yukinarit/envclasses/pull/42) | 從環境變數讀取 Decimal 時保留精度 | 開放中 |
 | 6 | [fedora-python/tox-current-env #93](https://github.com/fedora-python/tox-current-env/pull/93) | 補測未設定依賴或額外套件時的輸出 | 開放中 |
