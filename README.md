@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 31 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **44 個專案**送出 109 份 PR。
+**本輪已送出 35 / 100 份 PR**，其中 2 份已合併。兩輪合計向 **48 個專案**送出 113 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 23 | 31 | 2 | 28 | 1 |
+| 本輪 | 27 | 35 | 2 | 32 | 1 |
 | 前輪 | 22 | 78 | 3 | 75 | 0 |
-| **兩輪合計** | **44** | **109** | **5** | **103** | **1** |
+| **兩輪合計** | **48** | **113** | **5** | **107** | **1** |
 
-截至 **2026-12-29 16:48（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 16:55（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -75,6 +75,10 @@
 | 29 | [moneals/addresser #53](https://github.com/moneals/addresser/pull/53) | 41 | 避免未標示街道類型的地址在遇到重音字母或連字號時被截斷 | 開放中 |
 | 30 | [teekennedy/goldmark-markdown #38](https://github.com/teekennedy/goldmark-markdown/pull/38) | 22 | 允許選用底線標示 Markdown 強調文字，保留單字內必要的星號 | 開放中 |
 | 31 | [gb-libs/pydantic-geojson #166](https://github.com/gb-libs/pydantic-geojson/pull/166) | 39 | 輸出 GeoJSON 二維座標時省略不存在的高度，並保留數值為零的高度 | 開放中 |
+| 32 | [at-wat/ebml-go #242](https://github.com/at-wat/ebml-go/pull/242) | 95 | 修正寫入回呼回報的巢狀 EBML 元素位置 | 開放中 |
+| 33 | [python-tap/pytest-tap #147](https://github.com/python-tap/pytest-tap/pull/147) | 46 | 在 TAP 串流中保留 pytest 收集測試失敗時的錯誤訊息 | 開放中 |
+| 34 | [closeio/quotequail #103](https://github.com/closeio/quotequail/pull/103) | 71 | 保留轉寄郵件本文開頭含冒號的欄位，例如 `Timezone: UTC` | 開放中 |
+| 35 | [haxqer/vast #17](https://github.com/haxqer/vast/pull/17) | 57 | 解碼時檢查 XML 根元素，避免把 VMAP 文件誤讀為 VAST | 開放中 |
 
 ## 前輪投稿
 
