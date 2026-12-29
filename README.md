@@ -8,15 +8,15 @@
 
 ## 投稿進度
 
-**本輪已送出 44 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **50 個專案**送出 122 份 PR。
+**本輪已送出 47 / 100 份 PR**，其中 3 份已合併。兩輪合計向 **50 個專案**送出 125 份 PR。
 
 | 範圍 | 專案數 | 已投稿 | 已合併 | 開放中 | 關閉未合併 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 本輪 | 29 | 44 | 3 | 40 | 1 |
+| 本輪 | 29 | 47 | 3 | 43 | 1 |
 | 前輪 | 22 | 78 | 4 | 74 | 0 |
-| **兩輪合計** | **50** | **122** | **7** | **114** | **1** |
+| **兩輪合計** | **50** | **125** | **7** | **117** | **1** |
 
-截至 **2026-12-29 17:38（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
+截至 **2026-12-29 17:48（台灣時間）**。本輪從 2026-12-28 13:49 重新起算，前輪另列。每個上游 PR 網址只計一次，關閉的 PR 仍列入投稿數。兩輪都投稿過的專案在合計欄只算一次。這份紀錄不會自動更新，最新狀態請點進各 PR 查看。
 
 ## 已合併的改動
 
@@ -90,6 +90,9 @@
 | 42 | [symfony-cli/console #42](https://github.com/symfony-cli/console/pull/42) | 35 | 修正 Bash 按 Tab 補全 `auth:check` 時重複插入 `auth:` 的問題 | 開放中 |
 | 43 | [Colin-b/keepachangelog #67](https://github.com/Colin-b/keepachangelog/pull/67) | 52 | 示範用 `from_dict` 把新版本放在待發布項目下方，保留舊版本順序 | 開放中 |
 | 44 | [teekennedy/goldmark-markdown #39](https://github.com/teekennedy/goldmark-markdown/pull/39) | 22 | 將表格輸出為 Markdown，保留欄位對齊與行內程式碼中的直線符號 | 開放中 |
+| 45 | [moneals/addresser #54](https://github.com/moneals/addresser/pull/54) | 41 | 有加拿大省區及郵遞區號時，將地址末尾的 `CA` 識別為加拿大，避免誤判為加州 | 開放中 |
+| 46 | [closeio/quotequail #104](https://github.com/closeio/quotequail/pull/104) | 71 | 辨識捷克文轉寄郵件的分隔線、寄件者、收件者及主旨 | 開放中 |
+| 47 | [aredwood/zonefile-parser #67](https://github.com/aredwood/zonefile-parser/pull/67) | 14 | 保留 DS、NSEC、DNSKEY 和 RRSIG 記錄的所有文字欄位，支援跨行與省略名稱的寫法 | 開放中 |
 
 ## 前輪投稿
 
